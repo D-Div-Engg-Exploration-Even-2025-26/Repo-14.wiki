@@ -1,1 +1,8 @@
-# Team Information
+
+| SL.NO | NAME | SRN | ROLL.NO |
+|------|------|------|------|
+| 1 | SANJANA M K | 01FE25BCS235 | 401 |
+| 2 | ANUSHA S WALI | 01FE25BCS281 | 459 |
+| 3 | YASHAWINI RANI | 01FE25BCS238 | 404 |
+| 4 | KUNAL | 01FE25BCS099 | 440 |
+| 5 | AMOGH ADINAVAR | 01FE25BCS291 | 469 |
