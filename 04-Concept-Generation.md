@@ -1,4 +1,4 @@
-#4.1 Establishing Functions
+# 4.1 Establishing Functions
 <table border="1" cellpadding="8" cellspacing="0">
 <thead>
 <tr>
@@ -139,6 +139,8 @@
 # 4.3 Morphological Chart
 
 # 4.4 Generated Concepts
+<img width="1300" height="649" alt="Screenshot 2026-03-13 011616" src="https://github.com/user-attachments/assets/19e85188-29eb-4db9-9044-e7f6d359d805" />
+
 <table border="1" cellpadding="8" cellspacing="0">
 <thead>
 
