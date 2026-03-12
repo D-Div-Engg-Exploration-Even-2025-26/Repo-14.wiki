@@ -203,7 +203,7 @@ and attractive in design.
 </p>
 
 
-<h1>3.3 Identifying Constraints</h1>
+<h1>3.3 IDENTIFY CONSTRANTS </h1>
 
 <ul>
 <li>Battery life may last about 25–30 minutes.</li>
@@ -225,7 +225,7 @@ smooth and rough surfaces.
 </p>
 
 
-<h1>3.4 Establishing Functions</h1>
+<h1>3.4 ESTABLISH FUNCTIONS</h1>
 
 <ul>
 <li>The robot should walk and detect obstacles.</li>
