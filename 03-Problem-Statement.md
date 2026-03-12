@@ -196,6 +196,13 @@ safely explore risky or inaccessible areas where humans cannot go.
 <li>The design should allow future upgrades or modifications.</li>
 </ul>
 
+<h3>Problem Definition Version 1.1</h3>
+<p>
+Design a semi-automatic insectronics spider robot that is portable, user-friendly, 
+and attractive in design.
+</p>
+
+
 <h1>3.3 Identifying Constraints</h1>
 
 <ul>
@@ -207,6 +214,15 @@ safely explore risky or inaccessible areas where humans cannot go.
 <li>The battery should be removable.</li>
 <li>The project budget should not exceed ₹5500.</li>
 </ul>
+
+<h3>Problem Definition Version 1.2</h3>
+<p>
+Design a semi-automatic insectronics spider robot that is portable, user-friendly, 
+and attractive in design. The robot should be able to detect obstacles and move 
+using spider-like crawling motion. The robot should be controlled using a mobile 
+device through Bluetooth communication and should be capable of operating on 
+smooth and rough surfaces.
+</p>
 
 
 <h1>3.4 Establishing Functions</h1>
@@ -221,3 +237,13 @@ safely explore risky or inaccessible areas where humans cannot go.
 <li>The robot should support multiple movement modes.</li>
 <li>The robot should carry small payloads if required.</li>
 </ul>
+
+<h3>Problem Definition Version 1.3</h3>
+<p>
+Design a semi-automatic insectronics spider robot that is portable, user-friendly, 
+and attractive in design. The robot should be able to detect obstacles and move 
+using spider-like crawling motion. The robot should be controlled using a mobile 
+device through Bluetooth communication and operate on smooth and rough terrains. 
+The system should use a Li-Po rechargeable battery, the battery life should be 
+around 25–30 minutes, and the total project cost should not exceed ₹5500.
+</p>
