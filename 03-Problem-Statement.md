@@ -1,5 +1,10 @@
 # NEED STATEMENT
-    INSECTRONICS
+  
+
+<p>
+An Insectronics-based spider robot is needed to detect obstacles and 
+safely explore risky or inaccessible areas where humans cannot go.
+</p>
 
 # 3.1 QUESTION AND ANSWER
 
