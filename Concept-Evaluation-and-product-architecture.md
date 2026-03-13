@@ -175,13 +175,8 @@ The spider robot consists of the following subsystems:
 
 # 5.4 Function Clustering
 
-| Cluster | Functions |
-|------|------|
-| Locomotion Cluster | Leg movement and walking |
-| Sensing Cluster | Obstacle detection |
-| Control Cluster | Decision making and motion control |
-| Communication Cluster | Data exchange |
-| Power Cluster | Energy storage and distribution |
+![WhatsApp Image 2026-03-13 at 1 39 48 PM](https://github.com/user-attachments/assets/11eb636f-4265-421f-beb2-247ddb159bd4)
+
 
 ---
 
