@@ -2,28 +2,27 @@
 
 ## 5.1 Pugh Chart
 
-The Pugh chart method is used to evaluate multiple design concepts against a reference design (datum).  
-Each alternative design is compared with the datum based on defined objectives.
+The **Pugh chart method** is used to evaluate different design concepts by comparing them with a reference design called the **datum**.
 
-Symbols used in the chart:
+Each alternative design is compared based on predefined objectives.
+
+### Evaluation Symbols
 
 | Symbol | Meaning |
 |------|------|
-| `++` | Much better than datum |
-| `+` | Better than datum |
-| `0` | Same as datum |
-| `-` | Worse than datum |
-| `--` | Much worse than datum |
+| ++ | Much better than datum |
+| + | Better than datum |
+| 0 | Same as datum |
+| - | Worse than datum |
+| -- | Much worse than datum |
 
-The objectives considered for evaluation are:
+The following objectives were considered:
 
 - Safety  
 - Ease of use  
 - Portability  
 - Use of standard parts  
 - Cost  
-
-Each objective is assigned a weight based on its importance.
 
 ---
 
@@ -37,16 +36,16 @@ Each objective is assigned a weight based on its importance.
 | Use of standard parts | 8 |
 | Cost | 7 |
 
-Higher weights indicate greater importance in the design selection process.
+Higher weights indicate greater importance in the design evaluation.
 
 ---
 
 # 5.1.2 Pugh Chart for Alternative Designs
 
-Design 1 is selected as the **datum (reference design)**.
+Design 1 is used as the **Datum (Reference Design)**.
 
-| Design Objectives | Weight | Design 1 (Datum) | Design 2 | Design 3 | Design 4 | Design 5 |
-|------------------|--------|------------------|----------|----------|----------|----------|
+| Design Objective | Weight | Design 1 (Datum) | Design 2 | Design 3 | Design 4 | Design 5 |
+|---|---|---|---|---|---|---|
 | Safety | 7 | 0 | - | -- | - | - |
 | Ease of use | 6 | 0 | ++ | -- | - | ++ |
 | Portability | 5 | 0 | + | + | - | - |
@@ -70,15 +69,14 @@ Design 1 is selected as the **datum (reference design)**.
 # 5.1.4 Justification for the Scores
 
 ## Design 1 (Datum)
-This design is considered as the reference for comparison. All other designs are evaluated relative to this concept.
 
 | Objective | Score | Justification |
 |----------|------|--------------|
 | Safety | 0 | Taken as reference design |
-| Ease of use | 0 | Datum reference |
-| Portability | 0 | Datum reference |
-| Use of standard parts | 0 | Datum reference |
-| Cost | 0 | Datum reference |
+| Ease of use | 0 | Same as datum |
+| Portability | 0 | Same as datum |
+| Use of standard parts | 0 | Same as datum |
+| Cost | 0 | Same as datum |
 
 ---
 
@@ -86,10 +84,10 @@ This design is considered as the reference for comparison. All other designs are
 
 | Objective | Score | Justification |
 |----------|------|--------------|
-| Safety | 0 | Same as reference design |
-| Ease of use | +12 | Advanced design makes operation easier |
+| Safety | 0 | Same as reference |
+| Ease of use | +12 | Advanced design improves usability |
 | Portability | +5 | Compact structure reduces weight |
-| Use of standard parts | -8 | Uses more specialized components |
+| Use of standard parts | -8 | More specialized parts used |
 | Cost | +7 | Slightly expensive due to ESP32 sensors |
 
 ---
@@ -98,11 +96,11 @@ This design is considered as the reference for comparison. All other designs are
 
 | Objective | Score | Justification |
 |----------|------|--------------|
-| Safety | -7 | Less safety due to three-leg structure |
-| Ease of use | -12 | Difficult to operate and balance |
+| Safety | -7 | Lower safety due to three-leg structure |
+| Ease of use | -12 | Difficult to balance |
 | Portability | +5 | Compact and easy to carry |
-| Use of standard parts | +8 | Mostly standard components used |
-| Cost | 0 | Similar cost to reference design |
+| Use of standard parts | +8 | Mostly standard parts used |
+| Cost | 0 | Similar cost as reference |
 
 ---
 
@@ -110,11 +108,11 @@ This design is considered as the reference for comparison. All other designs are
 
 | Objective | Score | Justification |
 |----------|------|--------------|
-| Safety | -14 | Higher risk due to battery heating |
-| Ease of use | -6 | More legs increase handling complexity |
-| Portability | -5 | Large structure makes transport difficult |
-| Use of standard parts | -8 | Components not optimized |
-| Cost | +14 | Higher cost due to large size and battery |
+| Safety | -14 | Risk due to battery heating |
+| Ease of use | -6 | Handling becomes complex |
+| Portability | -5 | Large structure reduces portability |
+| Use of standard parts | -8 | Some parts are not standardized |
+| Cost | +14 | Higher cost due to size and battery |
 
 ---
 
@@ -123,16 +121,14 @@ This design is considered as the reference for comparison. All other designs are
 | Objective | Score | Justification |
 |----------|------|--------------|
 | Safety | -7 | Moderate safety due to high power usage |
-| Ease of use | +12 | Stable due to carbon fiber structure |
-| Portability | -5 | Larger body reduces portability |
-| Use of standard parts | 0 | Same as reference design |
-| Cost | +7 | Higher cost due to multiple sensors |
+| Ease of use | +12 | Stable structure improves usability |
+| Portability | -5 | Larger structure reduces portability |
+| Use of standard parts | 0 | Same as reference |
+| Cost | +7 | Expensive due to multiple sensors |
 
 ---
 
 # 5.2 Selected Design
-
-From the Pugh chart evaluation:
 
 | Design | Total Score |
 |------|------|
@@ -142,62 +138,99 @@ From the Pugh chart evaluation:
 | Design 4 | -13 |
 | Design 5 | 7 |
 
-### ✅ Selected Concept: **Design 2**
+### Selected Concept: **Design 2**
 
-Design 2 achieves the **highest positive score**, indicating that it provides the best balance between safety, usability, portability, and cost compared to the other alternatives.
+Design 2 achieved the **highest overall score**, making it the most suitable concept.
 
 ---
 
 # 5.3 Product Architecture
 
-The selected design is structured into the following subsystems:
+The spider robot consists of the following subsystems:
 
-1. **Locomotion System**
-   - Servo motors
-   - Linkage mechanisms
-   - Spider-leg structure
+### Locomotion System
+- Servo motors  
+- Linkage mechanisms  
+- Spider leg structure  
 
-2. **Control System**
-   - Arduino Mega microcontroller
-   - Servo driver module
+### Control System
+- Arduino Mega microcontroller  
+- Servo driver module  
 
-3. **Sensing System**
-   - HC-SR04 ultrasonic sensors
-   - Environmental detection components
+### Sensing System
+- HC-SR04 ultrasonic sensors  
 
-4. **Communication System**
-   - Wireless communication module (WiFi/Bluetooth)
+### Communication System
+- Wireless communication module  
 
-5. **Power System**
-   - Lithium battery pack
-   - Power distribution unit
+### Power System
+- Lithium battery pack  
+- Power distribution unit  
 
-6. **Structural System**
-   - Carbon fiber frame
-   - 3D printed PLA connectors
+### Structural System
+- Carbon fiber frame  
+- 3D printed PLA components  
 
 ---
 
 # 5.4 Function Clustering
 
-The system functions are grouped into clusters for better modular design.
-
 | Cluster | Functions |
-|-------|-----------|
-| Locomotion Cluster | Leg movement, walking mechanism |
+|------|------|
+| Locomotion Cluster | Leg movement and walking |
 | Sensing Cluster | Obstacle detection |
 | Control Cluster | Decision making and motion control |
-| Communication Cluster | Data exchange with external device |
+| Communication Cluster | Data exchange |
 | Power Cluster | Energy storage and distribution |
 
 ---
 
 # 5.5 Interaction Between Subsystems
 
-![WhatsApp Image 2026-03-13 at 1 40 25 PM](https://github.com/user-attachments/assets/f838c451-9d52-4730-accb-5a23f0ad89be)
+Interaction analysis determines how subsystems interact with each other.
 
+Three types of interactions were considered:
+
+- **Spatial interaction** – physical placement  
+- **Data interaction** – exchange of signals or information  
+- **Material interaction** – transfer of materials or energy  
+
+---
+
+## Subsystem 1 Interaction
+
+| Interaction Type | Subsystem 2 | Subsystem 3 |
+|---|---|---|
+| Spatial | Yes | Yes |
+| Data | Yes | No |
+| Material | No | No |
+
+---
+
+## Subsystem 2 Interaction
+
+| Interaction Type | Subsystem 1 | Subsystem 3 |
+|---|---|---|
+| Spatial | Yes | Yes |
+| Data | Yes | Yes |
+| Material | No | No |
+
+---
+
+## Subsystem 3 Interaction
+
+| Interaction Type | Subsystem 1 | Subsystem 2 |
+|---|---|---|
+| Spatial | Yes | Yes |
+| Data | Yes | No |
+| Material | No | No |
+
+---
 
 # Conclusion
 
-Using the Pugh chart method allowed systematic evaluation of multiple spider-robot design concepts.  
-Among the five alternatives, **Design 2 demonstrated the best overall performance**, making it the most suitable concept for implementation. further development.
+The **Pugh Chart evaluation** helped compare multiple spider robot designs systematically.
+
+Among the alternatives, **Design 2 achieved the highest score**, indicating the best balance between safety, usability, portability, and cost.
+
+The subsystem interaction analysis also confirms a clear and modular architecture for the final robot design.
