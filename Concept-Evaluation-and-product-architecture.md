@@ -194,16 +194,8 @@ The system functions are grouped into clusters for better modular design.
 
 # 5.5 Interaction Between Subsystems
 
-The subsystems interact as follows:
+![WhatsApp Image 2026-03-13 at 1 40 25 PM](https://github.com/user-attachments/assets/f838c451-9d52-4730-accb-5a23f0ad89be)
 
-1. Sensors collect environmental data.
-2. Sensor data is sent to the **Arduino controller**.
-3. The controller processes the data and determines movement commands.
-4. Commands are sent to **servo drivers and motors**.
-5. Communication module transmits system status externally.
-6. The power system supplies energy to all components.
-
----
 
 # Conclusion
 
