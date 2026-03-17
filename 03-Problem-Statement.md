@@ -138,7 +138,7 @@ safely explore risky or inaccessible areas where humans cannot go.
   </tr>
 
 </table>
-# 3.2 IDENTIFYING CLIENT'S OBJECTIVES
+<h1> 3.2 IDENTIFYING CLIENT'S OBJECTIVES
 
 
 <ul>
