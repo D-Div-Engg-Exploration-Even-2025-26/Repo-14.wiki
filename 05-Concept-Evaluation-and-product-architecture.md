@@ -187,7 +187,7 @@ Three types of interactions were considered:
 
 | Interaction Type | Subsystem 2 | Subsystem 3 |
 |---|---|---|
-| Spatial | Yes | Yes |
+| Spatial | Yes | No |
 | Data | Yes | No |
 | Material | No | No |
 
@@ -197,8 +197,8 @@ Three types of interactions were considered:
 
 | Interaction Type | Subsystem 1 | Subsystem 3 |
 |---|---|---|
-| Spatial | Yes | Yes |
-| Data | Yes | Yes |
+| Spatial | No | No |
+| Data | Yes | No |
 | Material | No | No |
 
 ---
@@ -207,8 +207,8 @@ Three types of interactions were considered:
 
 | Interaction Type | Subsystem 1 | Subsystem 2 |
 |---|---|---|
-| Spatial | Yes | Yes |
-| Data | Yes | No |
+| Spatial | No | No |
+| Data | Yes | Yes |
 | Material | No | No |
 
 ---
