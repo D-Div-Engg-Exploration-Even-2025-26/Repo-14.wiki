@@ -99,6 +99,28 @@
 
 <tr>
 <td>7</td>
+<td>actuators</td>
+<td>servo mg90s</td>
+<td>servo mg90s</td>
+<td>stepper motor</td>
+<td>servo 60 kg</td>
+<td>servo motors</td>
+</tr>
+
+
+<tr>
+<td>8</td>
+<td>mechanism</td>
+<td>linkage and servo gear</td>
+<td>linkage and servo gear</td>
+<td>linkage and servo gear</td>
+<td>linkage and servo gear</td>
+<td>linkage and servo gear</td>
+</tr>
+
+
+<tr>
+<td>7</td>
 <td></td>
 <td></td>
 <td></td>
