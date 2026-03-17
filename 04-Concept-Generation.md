@@ -37,6 +37,7 @@
 <th>Concept 2</th>
 <th>Concept 3</th>
 <th>Concept 4</th>
+<th>Concept 5</th>
 </tr>
 
 </thead>
@@ -50,6 +51,7 @@
 <td>4 legged spider using servos</td>
 <td>3 legged spider using servos</td>
 <td>8 legged spider</td>
+<td>six legged spider</td>
 </tr>
 
 <tr>
@@ -59,6 +61,7 @@
 <td>esp32 cam, ultrasonic</td>
 <td>esp32 cam module</td>
 <td>pir, ultrasonic sensors</td>
+<td>pir, ultrasonic sensor</td>
 </tr>
 
 <tr>
@@ -68,6 +71,7 @@
 <td>ESP 32</td>
 <td>raspberry pi</td>
 <td>Arduino mega</td>
+<td>aurdino mega</td>
 </tr>
 
 <tr>
@@ -77,6 +81,7 @@
 <td>Li-ion battery</td>
 <td>Lipo 3s 11.1V battery</td>
 <td>Lipo 4s Battery</td>
+<td>lipo 4s battery</td>
 </tr>
 
 <tr>
@@ -86,6 +91,7 @@
 <td>3D Printed PLA</td>
 <td>carbon fiber rods</td>
 <td>Silicon Rubber Tips</td>
+<td>acrylic sheets</td>
 </tr>
 
 <tr>
@@ -94,6 +100,7 @@
 <td>ESP 8266</td>
 <td>HC 05</td>
 <td>RF receiver, transmitter</td>
+<td>HC-12 module</td>
 <td>HC-12 module</td>
 </tr>
 
