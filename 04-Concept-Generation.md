@@ -1,137 +1,19 @@
 # 4.1 Establishing Functions
-<table border="1" cellpadding="8" cellspacing="0">
-<thead>
-<tr>
-<th>TEAM 5</th>
-<th>Functions from User Perspective</th>
-<th>Functions from Designer Perspective</th>
-</tr>
-</thead>
 
-<tbody>
-<tr>
-<td>1</td>
-<td>It should walk smoothly</td>
-<td>Design stable multi-leg gait mechanism</td>
-</tr>
-
-<tr>
-<td>2</td>
-<td>It should move on uneven surfaces</td>
-<td>Implement proper leg synchronization and balance control</td>
-</tr>
-
-<tr>
-<td>3</td>
-<td>It should avoid obstacles</td>
-<td>Integrate ultrasonic sensors with control logic</td>
-</tr>
-
-<tr>
-<td>4</td>
-<td>It should be easy to control</td>
-<td>Develop simple remote/app-based interface</td>
-</tr>
-
-<tr>
-<td>5</td>
-<td>It should work for long time</td>
-<td>Optimize battery capacity and power management</td>
-</tr>
-
-<tr>
-<td>6</td>
-<td>It should be lightweight</td>
-<td>Select lightweight materials (acrylic/PLA/aluminum)</td>
-</tr>
-
-<tr>
-<td>7</td>
-<td>It should move forward/back/turn</td>
-<td>Program servo motor movement sequences</td>
-</tr>
-
-<tr>
-<td>8</td>
-<td>It should be safe to use</td>
-<td>Ensure proper wiring and insulation</td>
-</tr>
-
-<tr>
-<td>9</td>
-<td>It should carry small camera/sensor</td>
-<td>Provide mounting frame and payload support</td>
-</tr>
-
-<tr>
-<td>10</td>
-<td>It should be affordable</td>
-<td>Affordability is considered</td>
-</tr>
-
-<tr>
-<td>11</td>
-<td>It should be durable</td>
-<td>Use strong joints and rigid chassis design</td>
-</tr>
-
-<tr>
-<td>12</td>
-<td>It should be found easily if lost</td>
-<td>Has GPS</td>
-</tr>
-
-<tr>
-<td>13</td>
-<td>It should have camouflage abilities</td>
-<td>Changes colour from black to radiant and vice versa</td>
-</tr>
-
-<tr>
-<td>14</td>
-<td>It should make a web or weave a web</td>
-<td>Liquid is inserted</td>
-</tr>
-
-<tr>
-<td>15</td>
-<td>It should walk on vertical walls</td>
-<td>Has suction cups or adhesive pads</td>
-</tr>
-
-<tr>
-<td>16</td>
-<td>It should have vision</td>
-<td>Camera module is present</td>
-</tr>
-
-<tr>
-<td>17</td>
-<td>It should work in dark</td>
-<td>Add LED lights</td>
-</tr>
-
-<tr>
-<td>18</td>
-<td>It should give alert when danger is detected</td>
-<td>Add buzzer or warning on mobile</td>
-</tr>
-
-<tr>
-<td>19</td>
-<td>It should detect humans (spying)</td>
-<td>PIR sensor</td>
-</tr>
-
-<tr>
-<td>20</td>
-<td>It should listen to our orders</td>
-<td>AI or Alexa inside it</td>
-</tr>
-
-</tbody>
-</table>
-
+| TEAM5 | Functions from User Perspective              | Functions from Designer perspective                          |
+|-------|---------------------------------------------|-------------------------------------------------------------|
+| 1     | It should walk smoothly                    | Design stable multi-leg gait mechanism                      |
+| 2     | It should move on uneven surfaces          | Implement proper leg synchronization and balance control    |
+| 3     | It should avoid obstacles                  | Integrate ultrasonic sensors with control logic             |
+| 4     | It should turn                             | Program servo motor movement sequences                      |
+| 5     | it should make a web or weave a web        | yes liquid is inserted                                     |
+| 6     | it should walk on vertical walls           | yes it has suction cups or adhesive pads                    |
+| 7     | it should have vision                      | camera module is present                                    |
+| 8     | it should work in dark                     | add led lights                                              |
+| 9     | it should give alert when danger is detected | add buzzer or warn us on mobile                          |
+| 10    | it should detect humans(spying)            | PIR sensor                                                  |
+| 11    | it should listen to our orders             | AI or alexa inside it                                       |
+-------
 # 4.2 Function Tree
 
 ![ft](https://github.com/user-attachments/assets/759bdcab-9df2-48c2-9998-95739af901d4)
