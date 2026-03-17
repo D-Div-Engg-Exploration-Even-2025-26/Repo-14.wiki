@@ -18,24 +18,25 @@ Each alternative design is compared based on predefined objectives.
 
 The following objectives were considered:
 
-- Safety  
-- Ease of use  
-- Portability  
-- Use of standard parts  
+- Stable walking  
+- wireless control 
+- detect obstacles  
+- navigate uneven or rough terrain  
 - Cost  
 
 ---
 
 # 5.1.1 Assignment of Weights
 
-| Objective | Weight |
-|-----------|--------|
-| Safety | 7 |
-| Ease of use | 6 |
-| Portability | 5 |
-| Use of standard parts | 8 |
-| Cost | 7 |
+## Task 1 - Assign weights to the objectives
 
+| Objectives                         | Weights |
+|:----------------------------------|:-------:|
+| stable walking                    |    9    |
+| wireless control                  |    8    |
+| detect obstacles                  |    7    |
+| navigate uneven or rough terrain  |    5    |
+| Cost                              |    6    |
 Higher weights indicate greater importance in the design evaluation.
 
 ---
@@ -44,87 +45,77 @@ Higher weights indicate greater importance in the design evaluation.
 
 Design 1 is used as the **Datum (Reference Design)**.
 
-| Design Objective | Weight | Design 1 (Datum) | Design 2 | Design 3 | Design 4 | Design 5 |
-|---|---|---|---|---|---|---|
-| Safety | 7 | 0 | - | -- | - | - |
-| Ease of use | 6 | 0 | ++ | -- | - | ++ |
-| Portability | 5 | 0 | + | + | - | - |
-| Use of standard parts | 8 | 0 | - | - | - | 0 |
-| Cost | 7 | 0 | + | 0 | ++ | + |
+## Task 2: Pugh Chart for 4 Alternative Designs
 
----
-
-# 5.1.3 Score Calculation
-
-| Design | Score (+) | Score (-) | Total Score |
-|------|------|------|------|
-| Design 1 | 0 | 0 | 0 |
-| Design 2 | 24 | 8 | **16** |
-| Design 3 | 5 | 27 | **-22** |
-| Design 4 | 15 | 28 | **-13** |
-| Design 5 | 19 | 12 | **7** |
-
+| Design Objectives                  | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
+|-----------------------------------|---------|----------|----------|----------|----------|----------|
+| stable walking                    | 9       | 0        | DATUM    | -        | -        | -        |
+| wireless control                  | 8       | -        | DATUM    | ++       | +        | +        |
+| detect obstacles                  | 7       | 0        | DATUM    | --       | 0        | 0        |
+| navigate uneven or rough terrain  | 5       | -        | DATUM    | +        | -        | -        |
+| Cost                              | 6       | -        | DATUM    | --       | --       | --       |
+| **Score (+)**                     |         | 0        | 0        | 21       | 8        | 8        |
+| **Score (-)**                     |         | 19       | 0        | 35       | 26       | 26       |
+| **Total**                         |         | -19      | 0        | -14      | -18      | -18      |
 ---
 
 # 5.1.4 Justification for the Scores
 
 ## Design 1 (Datum)
-
-| Objective | Score | Justification |
-|----------|------|--------------|
-| Safety | 0 | Taken as reference design |
-| Ease of use | 0 | Same as datum |
-| Portability | 0 | Same as datum |
-| Use of standard parts | 0 | Same as datum |
-| Cost | 0 | Same as datum |
-
+| Design No. | Objective                        | Score Allocated | Justification for the Score                                                                 |
+|------------|----------------------------------|-----------------|---------------------------------------------------------------------------------------------|
+| 1          | stable walking                   | 0               | same as reference                                                                           |
+| 1          | wireless control                 | -8              | less control since hc 05 bluetooth module with less latency and range rather than wifi      |
+| 1          | detect obstacles                 | 0               | same as reference use pir and ultrasonic sensors                                             |
+| 1          | navigate uneven or rough terrain | -5              | only cam vision is used which is less accurate than esp 32 module                           |
+| 1          | Cost                             | -6              | cost is more since arduino is used                                                           |
 ---
 
 ## Design 2
 
-| Objective | Score | Justification |
-|----------|------|--------------|
-| Safety | 0 | Same as reference |
-| Ease of use | +12 | Advanced design improves usability |
-| Portability | +5 | Compact structure reduces weight |
-| Use of standard parts | -8 | More specialized parts used |
-| Cost | +7 | Slightly expensive due to ESP32 sensors |
+| Design No. | Objective                        | Score Allocated | Justification for the Score |
+|------------|----------------------------------|-----------------|-----------------------------|
+| 2          | stable walking                   | 0               | DATUM                       |
+| 2          | wireless control                 | 0               | DATUM                       |
+| 2          | detect obstacles                 | 0               | DATUM                       |
+| 2          | navigate uneven or rough terrain | 0               | DATUM                       |
+| 2          | Cost                             | 0               | DATUM                       |
 
 ---
 
 ## Design 3
 
-| Objective | Score | Justification |
-|----------|------|--------------|
-| Safety | -7 | Lower safety due to three-leg structure |
-| Ease of use | -12 | Difficult to balance |
-| Portability | +5 | Compact and easy to carry |
-| Use of standard parts | +8 | Mostly standard parts used |
-| Cost | 0 | Similar cost as reference |
+| Design No. | Objective                        | Score Allocated | Justification for the Score                                                                 |
+|------------|----------------------------------|-----------------|---------------------------------------------------------------------------------------------|
+| 3          | stable walking                   | -9              | less stable since it has only 3 legs, it becomes less balancing and hard to control         |
+| 3          | wireless control                 | 16              | more accurate control since rf receiver and transmitter used with raspberry pi              |
+| 3          | detect obstacles                 | -14             | cannot detect obstacles by its own since only esp32 cam module is used                      |
+| 3          | navigate uneven or rough terrain | 5               | it is more controllable in uneven terrains since raspberry pi is used, can be autonomous    |
+| 3          | Cost                             | -12             | cost is much higher since raspberry pi and rf modules are costly                            |
 
 ---
 
 ## Design 4
 
-| Objective | Score | Justification |
-|----------|------|--------------|
-| Safety | -14 | Risk due to battery heating |
-| Ease of use | -6 | Handling becomes complex |
-| Portability | -5 | Large structure reduces portability |
-| Use of standard parts | -8 | Some parts are not standardized |
-| Cost | +14 | Higher cost due to size and battery |
+| Design No. | Objective                        | Score Allocated | Justification for the Score                                                                 |
+|------------|----------------------------------|-----------------|---------------------------------------------------------------------------------------------|
+| 4          | stable walking                   | -9              | stable walking but risk of collision of legs                                                 |
+| 4          | wireless control                 | 8               | more controllable in long range up to 1 km since hc 12 is used                              |
+| 4          | detect obstacles                 | 0               | detects obstacles and moving objects using PIR sensors, same as reference                   |
+| 4          | navigate uneven or rough terrain | -5              | cannot navigate uneven terrains since it is hard to move 8 legs on rough surfaces           |
+| 4          | Cost                             | -12             | cost is too high since 8 legs require 24 servos                                              |
 
 ---
 
 ## Design 5
 
-| Objective | Score | Justification |
-|----------|------|--------------|
-| Safety | -7 | Moderate safety due to high power usage |
-| Ease of use | +12 | Stable structure improves usability |
-| Portability | -5 | Larger structure reduces portability |
-| Use of standard parts | 0 | Same as reference |
-| Cost | +7 | Expensive due to multiple sensors |
+| Design No. | Objective                        | Score Allocated | Justification for the Score                                                                 |
+|------------|----------------------------------|-----------------|---------------------------------------------------------------------------------------------|
+| 5          | stable walking                   | -9              | stable walking but risk of collision of legs                                                 |
+| 5          | wireless control                 | 8               | more controllable in long range up to 1 km since hc 12 is used                              |
+| 5          | detect obstacles                 | 0               | detects obstacles and moving objects using PIR sensors, same as reference                   |
+| 5          | navigate uneven or rough terrain | -5              | cannot navigate uneven terrains since it is hard to move 6 legs on rough surfaces           |
+| 5          | Cost                             | -12             | cost is too high since 6 legs require 18 servos                                              |
 
 ---
 
@@ -132,11 +123,11 @@ Design 1 is used as the **Datum (Reference Design)**.
 
 | Design | Total Score |
 |------|------|
-| Design 1 | 0 |
-| **Design 2** | **16** |
-| Design 3 | -22 |
-| Design 4 | -13 |
-| Design 5 | 7 |
+| Design 1 | -19 |
+| **Design 2** | **0** |
+| Design 3 | -14 |
+| Design 4 | -18 |
+| Design 5 | -18 |
 
 ### Selected Concept: **Design 2**
 
