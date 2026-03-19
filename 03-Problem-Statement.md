@@ -138,55 +138,42 @@ safely explore risky or inaccessible areas where humans cannot go.
   </tr>
 
 </table>
-# # 3.2 IDENTIFYING CLIENT'S OBJECTIVES
 
 
-<ul>
-<li>Robot should be capable of operating on smooth and rough surfaces and terrains.</li>
-<li>It should be controlled by wireless control system.</li>
-<li>Movement should be accurate with no lags and it should be crawling movement.</li>
-<li>Robot should be camouflage for surveillance mission</li>
-<li>WiFi communication is preferred</li>
-<li>battery which lasts up to 25 to 30 minutes.</li>
-<li>Robot should weigh under ______ and size ______.</li>
-<li>Yes, it needs modification and upgrades in future with AI integration.</li>
-</ul>
+# 3.2 IDENTIFYING CLIENT'S OBJECTIVES
 
-<h3>Problem Definition Version 1.1</h3>
-<p>
+- Robot should be capable of operating on smooth and rough surfaces and terrains.
+- It should be controlled by wireless control system.
+- Movement should be accurate with no lags and it should be crawling movement.
+- Robot should be camouflage for surveillance mission
+- WiFi communication is preferred
+- Battery which lasts up to 25 to 30 minutes.
+- Robot should weigh under ______ and size ______.
+- Yes, it needs modification and upgrades in future with AI integration.
+
+### Problem Definition Version 1.1
 Design a semi-automatic insectronics spider robot that is portable, user-friendly, and capable of operating on smooth and rough terrains using a spider-like crawling motion. The robot should move stably in narrow and rocky areas where other robots cannot easily reach and to support basic monitoring tasks.
-</p>
 
+# 3.3 IDENTIFY CONSTRAINTS
 
-<h1>3.3 IDENTIFY CONSTRANTS </h1>
+- Since it runs in rocky terrains, it should move in slow speed.
+- My budget is about 5500 rupees.
+- Make it as simple as possible, keep only 4 legs of spider.
+- Make it hard and rigid with PLA.
+- Prefer battery which is less cost and still efficient.
+- Yes, it is okay if it is dust proof (not waterproof) since budget is low.
 
-<ul>
-<li>Since it runs in rocky terrains, it should move in slow speed. </li>
-<li>My budget is about 5500 rupees.</li>
-<li>Make it as simple as possible, keep only 4 legs of spider. </li>
-<li>Make it hard and rigid with PLA.</li>
-<li>Prefer battery which is less cost and still efficient.</li>
-<li>Yes, it is okay if it is dust proof (not waterproof) since budget is low.</li>
-</ul>
+### Problem Definition Version 1.2
+Design a semi-automatic insectronics spider robot that is portable, user-friendly, and capable of operating on smooth and rough terrains using a spider-like crawling motion. The robot should move stably in narrow and rocky areas where other robots cannot easily reach and to support basic monitoring tasks. The design should satisfy constraints such as maintaining the project cost within ₹5500 and providing battery operation for about 25–30 minutes.
 
-<h3>Problem Definition Version 1.2</h3>
-<p>
-Design a semi-automatic insectronics spider robot that is portable, user-friendly, and capable of operating on smooth and rough terrains using a spider-like crawling motion. The robot should move stably in narrow and rocky areas where other robots cannot easily reach and to support basic monitoring tasks. The design should satisfy constraints such as maintaining the project cost within ₹5500 and providing battery operation for about 25–30 minutes
-</p>
+# 3.4 ESTABLISH FUNCTIONS
 
+- The robot should be capable of using a suitable locomotion system for rocky terrains.
+- It should enter narrow rocky terrains where humans cannot enter.
+- Spider design allows movement in narrow and rocky terrains where other systems cannot operate.
+- It should be controlled by a mobile phone.
+- Yes, a camera module can be added to identify objects.
+- It should have a small compartment to carry payload if space is available.
 
-<h1>3.4 ESTABLISH FUNCTIONS</h1>
-
-<ul>
-<li>The robot should be capable of using a suitable locomotion system for rocky terrains.</li>
-<li>It should enter narrow rocky terrains where humans cannot enter.</li>
-<li>Spider design allows movement in narrow and rocky terrains where other systems cannot operate.</li>
-<li>It should be controlled by a mobile phone.</li>
-<li>Yes, a camera module can be added to identify objects.</li>
-<li>It should have a small compartment to carry payload if space is available.</li>
-</ul>
-
-<h3>Problem Definition Version 1.3</h3>
-<p>
-Design a semi-automatic insectronics spider robot that is portable, user-friendly, and capable of operating on smooth and rough terrains using a spider-like crawling motion. The robot should  move stably in narrow and rocky areas where other robots cannot easily reach and to support basic monitoring tasks. The design should satisfy constraints such as maintaining the project cost within ₹5500 and providing battery operation for about 25–30 minutes. The robot should perform functions such as crawling over rough terrains, navigating narrow spaces, crossing small obstacles, maintaining balance and stability, capturing images for surveillance, detecting objects, and receiving wireless control commands from a mobile device.
-</p>
+### Problem Definition Version 1.3
+Design a semi-automatic insectronics spider robot that is portable, user-friendly, and capable of operating on smooth and rough terrains using a spider-like crawling motion. The robot should move stably in narrow and rocky areas where other robots cannot easily reach and to support basic monitoring tasks. The design should satisfy constraints such as maintaining the project cost within ₹5500 and providing battery operation for about 25–30 minutes. The robot should perform functions such as crawling over rough terrains, navigating narrow spaces, crossing small obstacles, maintaining balance and stability, capturing images for surveillance, detecting objects, and receiving wireless control commands from a mobile device.
