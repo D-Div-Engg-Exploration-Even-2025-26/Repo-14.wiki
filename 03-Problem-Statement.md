@@ -138,8 +138,8 @@ safely explore risky or inaccessible areas where humans cannot go.
   </tr>
 
 </table>
-<h2> 3.2 IDENTIFYING CLIENT'S OBJECTIVES
----
+# # 3.2 IDENTIFYING CLIENT'S OBJECTIVES
+
 
 <ul>
 <li>Robot should be capable of operating on smooth and rough surfaces and terrains.</li>
