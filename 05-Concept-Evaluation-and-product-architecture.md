@@ -26,7 +26,8 @@ The following objectives were considered:
 
 ---
 
-# 5.1.1 Assignment of Weights
+
+    # 5.1.1 Assignment of Weights
 
 ## Task 1 - Assign weights to the objectives
 
@@ -41,7 +42,8 @@ Higher weights indicate greater importance in the design evaluation.
 
 ---
 
-# 5.1.2 Pugh Chart for Alternative Designs
+
+     # 5.1.2 Pugh Chart for Alternative Designs
 
 Design 1 is used as the **Datum (Reference Design)**.
 
@@ -59,7 +61,8 @@ Design 1 is used as the **Datum (Reference Design)**.
 | **Total**                         |         | -19      | 0        | -14      | -18      | -18      |
 ---
 
-# 5.1.4 Justification for the Scores
+
+     # 5.1.3 Justification for the Scores
 
 ## Design 1 (Datum)
 | Design No. | Objective                        | Score Allocated | Justification for the Score                                                                 |
