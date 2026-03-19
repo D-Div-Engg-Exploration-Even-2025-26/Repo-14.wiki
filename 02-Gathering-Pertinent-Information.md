@@ -6,15 +6,15 @@
 ##  Brainstorming & Design Evolution
 Our engineering journey followed a **"Narrowing the Funnel"** methodology. We analyzed various biological locomotion models, weighing their mechanical advantages against our technical constraints.
 
-###  Phase 1: The Butterfly (Aerial Exploration)
+ Phase 1: The Butterfly (Aerial Exploration)
 * **Initial Thought:** We explored micro-aerial vehicles (MAVs) focusing on high-frequency oscillating wing mechanisms.
 * **Engineering Pivot:** After analyzing bionic flight mechanics (Source 1), we realized the material science required for ultra-lightweight actuators and flight-stabilization sensors was beyond our current hardware scope.
 
-###  Phase 2: The Ant (Hexapod Basics)
+ Phase 2: The Ant (Hexapod Basics)
 * **Initial Thought:** We moved to terrestrial models, specifically studying the tripod gait of ants for high-stability ground transport.
 * **Engineering Pivot:** While stable, the mechanical linkage system of the ant (Source 2) lacked the agility required for omnidirectional movement. We decided to transition to a more versatile arachnid-inspired model.
 
-###  Phase 3: The Spider (Final Selection)
+ Phase 3: The Spider (Final Selection)
 * **The Decision:** We settled on a **Spider-Bot (Hexapod/Octopod)** configuration. This model offers a perfect balance between kinematic complexity and structural redundancy, allowing us to implement independent servo control for each limb.
 
 ---
