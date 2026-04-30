@@ -29,6 +29,8 @@
 <img width="750" height="475" alt="image" src="https://github.com/user-attachments/assets/4c02082a-537d-481b-bdeb-66200fba862f" />
 
 
+# 6.3 3D MODELLING IN ONSHAPE
+
 ## GEAR FOR ROTATING HINGES
 <img width="1778" height="945" alt="image" src="https://github.com/user-attachments/assets/c47918f0-382f-4a39-ab11-70e2902ba7ac" />
 
@@ -53,7 +55,7 @@
 <img width="972" height="567" alt="image" src="https://github.com/user-attachments/assets/11b84d26-5203-445d-94b1-e79c81ad93af" />
 
 
-## CIRCUIT DIAGRAM 
+# 6.3 CIRCUIT DIAGRAM 
 <img width="1017" height="533" alt="image" src="https://github.com/user-attachments/assets/82f097cc-7a33-4b67-83c9-97c2b595edb0" />
 
 
@@ -61,7 +63,7 @@
 <img width="1059" height="530" alt="image" src="https://github.com/user-attachments/assets/22b9e6c5-0f29-4e17-bddd-f092ae39f8b3" />
 
 
-## FLOW CHART-WORKING PROCESS
+# 6.4 FLOW CHART-WORKING PROCESS
 <img width="1054" height="1492" alt="WhatsApp Image 2026-04-27 at 11 22 24 PM" src="https://github.com/user-attachments/assets/a6be1635-af02-4a9d-880d-4a248f21f753" />
 
 
