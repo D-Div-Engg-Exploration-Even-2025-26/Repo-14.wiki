@@ -29,7 +29,7 @@
 <img width="750" height="475" alt="image" src="https://github.com/user-attachments/assets/4c02082a-537d-481b-bdeb-66200fba862f" />
 
 
-# 6.3 3D MODELLING IN ONSHAPE
+# 6.2 3D MODELLING IN ONSHAPE
 
 ## GEAR FOR ROTATING HINGES
 <img width="1778" height="945" alt="image" src="https://github.com/user-attachments/assets/c47918f0-382f-4a39-ab11-70e2902ba7ac" />
