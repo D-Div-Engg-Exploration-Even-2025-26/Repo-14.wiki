@@ -1,0 +1,68 @@
+# 6.1 2D SKETCHES OF ALL PARTS
+
+## TOP-DOWN SCHEMATIC DIAGRAM
+<img width="780" height="1040" alt="WhatsApp Image 2026-04-30 at 9 52 52 PM" src="https://github.com/user-attachments/assets/1ec134e0-2a2c-466b-b10b-4e363e5464fc" />
+
+## MAIN BODY
+<img width="985" height="583" alt="image" src="https://github.com/user-attachments/assets/3d54110e-5d6c-4c4e-bdbf-7d2af7f96a0e" />
+
+## LINKS
+<img width="268" height="374" alt="image" src="https://github.com/user-attachments/assets/9e911c93-2403-47b9-b864-6ad721f1f7e4" />
+
+
+## BASE
+<img width="258" height="342" alt="image" src="https://github.com/user-attachments/assets/e09b6dfa-a501-4a4b-a149-00a115f4a988" />
+
+## ROD
+<img width="677" height="181" alt="image" src="https://github.com/user-attachments/assets/fb8e55ad-97a6-4139-8b6a-1822c64add63" />
+
+
+## FOOT
+<img width="486" height="373" alt="image" src="https://github.com/user-attachments/assets/2b23bb1f-1c81-432d-824c-75c221d7facb" />
+
+
+## LINKS
+<img width="351" height="140" alt="image" src="https://github.com/user-attachments/assets/7810e65d-513d-46e8-b35e-b0358343efc5" />
+
+
+## GEARS
+<img width="750" height="475" alt="image" src="https://github.com/user-attachments/assets/4c02082a-537d-481b-bdeb-66200fba862f" />
+
+
+## GEAR FOR ROTATING HINGES
+<img width="1778" height="945" alt="image" src="https://github.com/user-attachments/assets/c47918f0-382f-4a39-ab11-70e2902ba7ac" />
+
+
+## GEARS ATTACHED TO SHAFT OF SERVO MOTOR THEN THE ROD
+<img width="1651" height="953" alt="image" src="https://github.com/user-attachments/assets/fd7f923d-d599-450d-960b-3b9a405be6d5" />
+
+
+## LINKAGES TO HOLD THE FOOT HINGES
+<img width="1776" height="946" alt="image" src="https://github.com/user-attachments/assets/4f7e2656-8552-466b-a311-03ac5756933c" />
+
+
+## FOOT LINKAGES, KLAANE MECHANISM-CRANK AND ROCKER
+<img width="1283" height="868" alt="image" src="https://github.com/user-attachments/assets/851d6991-8810-4515-950b-9a47f6a301a7" />
+
+
+## BODY OF THE SPIDER 
+<img width="1688" height="951" alt="image" src="https://github.com/user-attachments/assets/3201f1d3-175c-49c5-b710-b0e45a236628" />
+
+
+## ROD
+<img width="972" height="567" alt="image" src="https://github.com/user-attachments/assets/11b84d26-5203-445d-94b1-e79c81ad93af" />
+
+
+## CIRCUIT DIAGRAM 
+<img width="1017" height="533" alt="image" src="https://github.com/user-attachments/assets/82f097cc-7a33-4b67-83c9-97c2b595edb0" />
+
+
+## CODE TO RUN THE CIRCUIT
+<img width="1059" height="530" alt="image" src="https://github.com/user-attachments/assets/22b9e6c5-0f29-4e17-bddd-f092ae39f8b3" />
+
+
+## FLOW CHART-WORKING PROCESS
+<img width="1054" height="1492" alt="WhatsApp Image 2026-04-27 at 11 22 24 PM" src="https://github.com/user-attachments/assets/a6be1635-af02-4a9d-880d-4a248f21f753" />
+
+
+## 
