@@ -136,12 +136,8 @@
 
 <tr><td>7</td><td>Jumper Wires</td><td>Male-Male / Male-Female Assorted</td><td>20+</td></tr>
 
-<tr><td>8</td><td>7805 Voltage Regulator</td><td>5V Fixed Voltage Regulator</td><td>1</td></tr>
+<tr><td>8</td><td>5V DC Adapter</td><td>5V, 2A Power Supply</td><td>1</td></tr>
 
-<tr><td>9</td><td>Electrolytic Capacitor</td><td>100 µF Voltage Stabilization Capacitor</td><td>1</td></tr>
-
-<tr><td>10</td><td>5V DC Adapter</td><td>5V, 2A Power Supply</td><td>1</td></tr>
-
-<tr><td>11</td><td>USB Cable</td><td>Micro-USB Programming Cable</td><td>1</td></tr>
+<tr><td>9</td><td>USB Cable</td><td>Micro-USB Programming Cable</td><td>1</td></tr>
 
 </table>
