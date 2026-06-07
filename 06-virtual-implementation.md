@@ -107,7 +107,7 @@
 <tr><td>20</td><td>Nut Bolt</td><td>Ø4 mm × 30 mm</td><td>1</td></tr>
 <tr><td>21</td><td>Top Plate</td><td>Acrylic Sheet, 4 mm</td><td>1</td></tr>
 <tr><td>22</td><td>Washers</td><td>Ø8 mm</td><td>12</td></tr>
-<tr><td>23</td><td>Nut Bolt Set</td><td>Ø2 mm × 35 mm</td><td>8</td></tr>
+<tr><td>23</td><td>acrylic sheet</td><td>Ø4 mm</td><td>4</td></tr>
 
 </table>
 
