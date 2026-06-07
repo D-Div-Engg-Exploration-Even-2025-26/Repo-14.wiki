@@ -56,7 +56,8 @@
 
 
 # 6.3 CIRCUIT DIAGRAM 
-<img width="1017" height="533" alt="image" src="https://github.com/user-attachments/assets/82f097cc-7a33-4b67-83c9-97c2b595edb0" />
+<img width="566" height="305" alt="image" src="https://github.com/user-attachments/assets/89450759-3083-4b92-b039-068d829ceebf" />
+
 
 
 ## CODE TO RUN THE CIRCUIT
