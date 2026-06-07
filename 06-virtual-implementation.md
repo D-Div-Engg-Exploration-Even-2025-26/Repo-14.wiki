@@ -1,7 +1,7 @@
 # 6.1 2D SKETCHES OF ALL PARTS
 
 ## TOP-DOWN SCHEMATIC DIAGRAM
-<img width="780" height="1040" alt="WhatsApp Image 2026-04-30 at 9 52 52 PM" src="https://github.com/user-attachments/assets/1ec134e0-2a2c-466b-b10b-4e363e5464fc" />
+<img width="727" height="801" alt="WhatsApp Image 2026-06-07 at 8 28 32 PM" src="https://github.com/user-attachments/assets/1d09b52d-6c9c-4f70-8ebc-efb3f3692899" />
 
 ## MAIN BODY
 <img width="985" height="583" alt="image" src="https://github.com/user-attachments/assets/3d54110e-5d6c-4c4e-bdbf-7d2af7f96a0e" />
