@@ -58,6 +58,22 @@
 ## ROD
 <img width="972" height="567" alt="image" src="https://github.com/user-attachments/assets/11b84d26-5203-445d-94b1-e79c81ad93af" />
 
+
+## TOP VEIW 
+<img width="755" height="349" alt="image" src="https://github.com/user-attachments/assets/6bfb1bbb-db03-4c6a-b883-0f4259e95d01" />
+  
+
+
+# SIDE VEIW 
+<img width="454" height="337" alt="image" src="https://github.com/user-attachments/assets/e534d2e6-b8c7-4229-b76d-02fcc9f59fc8" />
+
+
+
+## BOTTOM VIEW
+<img width="750" height="337" alt="image" src="https://github.com/user-attachments/assets/fba5ce4c-21af-4077-808d-b773ea0a3595" />
+
+
+
 ## FINAL ASSEMBLY OF PROTOTYPE
 <img width="938" height="469" alt="image" src="https://github.com/user-attachments/assets/3de96fe6-ae37-4d36-a0b0-0630290dc83e" />
 
