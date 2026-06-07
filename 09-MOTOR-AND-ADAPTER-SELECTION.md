@@ -1,4 +1,4 @@
-# Power Supply Calculation
+# 9.1 Power Supply Calculation
 
 ## Components Used
 
@@ -54,7 +54,7 @@ The total power consumption of the spider robot is approximately **5.3 W**. Ther
 
 ---
 
-# Motor Sizing Calculation (MG996R Servo)
+# 9.2 Motor Sizing Calculation (MG996R Servo)
 
 ## Servo Specifications
 
