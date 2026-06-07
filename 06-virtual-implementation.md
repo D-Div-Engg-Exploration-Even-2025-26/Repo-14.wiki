@@ -76,6 +76,7 @@
 
 
 ## BILL OF MATERIALS
+<h2>Mechanical Components</h2>
 
 <table>
 <tr>
@@ -111,3 +112,36 @@
 
 </table>
 
+<h2>Electronics Components</h2>
+
+<table>
+<tr>
+<th>Sl.No</th>
+<th>Component</th>
+<th>Specification</th>
+<th>Quantity</th>
+</tr>
+
+<tr><td>1</td><td>ESP32 Development Board</td><td>Dual-Core Wi-Fi + Bluetooth Microcontroller</td><td>1</td></tr>
+
+<tr><td>2</td><td>MG995 Servo Motor</td><td>High Torque Servo Motor (4.8V–7.2V)</td><td>1</td></tr>
+
+<tr><td>3</td><td>HC-SR04 Ultrasonic Sensor</td><td>Distance Measurement Sensor (2–400 cm)</td><td>1</td></tr>
+
+<tr><td>4</td><td>DHT11 Sensor</td><td>Temperature & Humidity Sensor</td><td>1</td></tr>
+
+<tr><td>5</td><td>BMP280/BMP388 Sensor</td><td>Pressure, Temperature & Altitude Sensor</td><td>1</td></tr>
+
+<tr><td>6</td><td>Breadboard</td><td>Half Size Solderless Breadboard</td><td>1</td></tr>
+
+<tr><td>7</td><td>Jumper Wires</td><td>Male-Male / Male-Female Assorted</td><td>20+</td></tr>
+
+<tr><td>8</td><td>7805 Voltage Regulator</td><td>5V Fixed Voltage Regulator</td><td>1</td></tr>
+
+<tr><td>9</td><td>Electrolytic Capacitor</td><td>100 µF Voltage Stabilization Capacitor</td><td>1</td></tr>
+
+<tr><td>10</td><td>5V DC Adapter</td><td>5V, 2A Power Supply</td><td>1</td></tr>
+
+<tr><td>11</td><td>USB Cable</td><td>Micro-USB Programming Cable</td><td>1</td></tr>
+
+</table>
