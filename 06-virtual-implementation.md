@@ -79,12 +79,193 @@
 
 
 # 6.3 CIRCUIT DIAGRAM 
-<img width="566" height="305" alt="image" src="https://github.com/user-attachments/assets/89450759-3083-4b92-b039-068d829ceebf" />
+<img width="1600" height="864" alt="WhatsApp Image 2026-06-07 at 11 27 52 PM" src="https://github.com/user-attachments/assets/11725ad9-a2e9-492c-a16d-e493ef196cf3" />
+
 
 
 
 ## CODE TO RUN THE CIRCUIT
 <img width="1059" height="530" alt="image" src="https://github.com/user-attachments/assets/22b9e6c5-0f29-4e17-bddd-f092ae39f8b3" />
+
+#include <WiFi.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebServer.h>
+#include <DHT.h>
+#include <Adafruit_BMP280.h>
+#include <ESP32Servo.h>
+#include <ArduinoJson.h>
+
+// ---------------------------------------------------------
+// Pin Definitions
+// ---------------------------------------------------------
+#define DHTPIN 19
+#define DHTTYPE DHT11
+
+#define BMP_SDA 21
+#define BMP_SCL 22
+
+#define TRIG_PIN 5
+#define ECHO_PIN 18
+
+#define SERVO_PIN 23
+
+// ---------------------------------------------------------
+// Global Objects & Constants
+// ---------------------------------------------------------
+DHT dht(DHTPIN, DHTTYPE);
+Adafruit_BMP280 bmp; // I2C
+Servo myServo;
+
+AsyncWebServer server(80);
+AsyncWebSocket ws("/telemetry");
+
+// CHANGE THESE to match your mobile hotspot details exactly
+const char* ssid = "A06";         
+const char* password = "12344321"; 
+
+unsigned long lastTelemetryTime = 0;
+bool isMovingForward = false;
+float currentDistanceCm = 100.0; // Track globally for collision checks
+
+// Helper to read Ultrasonic Sensor (HC-SR04)
+float getDistance() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+  
+  long duration = pulseIn(ECHO_PIN, HIGH, 10000); // 10ms timeout
+  if (duration == 0) return -1.0;
+  return duration * 0.034 / 2.0; // Distance in cm
+}
+
+void setup() {
+  Serial.begin(115200);
+  Serial.println("Initializing Spider Boat Controller...");
+
+  // 1. Initialize Servo
+  myServo.attach(SERVO_PIN);
+  myServo.write(90); // Center position (Stop state)
+
+  // 2. Initialize HC-SR04 Ultrasonic Pins
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+
+  // 3. Initialize Sensors
+  dht.begin();
+  if (!bmp.begin(0x76)) {
+    Serial.println("Could not find a valid BMP280 sensor, checking connections...");
+  }
+
+  // 4. Connect to Mobile Hotspot
+  WiFi.mode(WIFI_STA);
+  WiFi.begin(ssid, password);
+  Serial.print("Connecting to Mobile Hotspot");
+  
+  // Wait for connection (runs indefinitely until connected)
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  
+  Serial.println("");
+  Serial.println("\n--- WiFi Connected ---");
+  Serial.print("Connected to Hotspot: ");
+  Serial.println(ssid);
+  Serial.print("ESP32 IP Address: ");
+  Serial.println(WiFi.localIP()); // COPY THIS IP ADDRESS
+  Serial.println("----------------------\n");
+
+  // 5. Setup Web Server (Enable CORS for Chrome UI connection)
+  DefaultHeaders::Instance().addHeader("Access-Control-Allow-Origin", "*");
+
+  // --- HTTP Command Endpoints ---
+  server.on("/forward", HTTP_GET, [](AsyncWebServerRequest *request){
+    // Obstacle check: Do not move forward if something is closer than 20cm
+    if (currentDistanceCm > 0 && currentDistanceCm < 20.0) {
+      myServo.write(90); // Stop
+      isMovingForward = false;
+      Serial.println("[API] Forward command blocked: Obstacle detected!");
+    } else {
+      myServo.write(0); // 0 is forward speed on 360-degree servo
+      isMovingForward = true;
+    }
+    request->send(200, "text/plain", "OK");
+  });
+
+  server.on("/backward", HTTP_GET, [](AsyncWebServerRequest *request){
+    myServo.write(180); // 180 is backward speed on 360-degree servo
+    isMovingForward = false; 
+    request->send(200, "text/plain", "OK");
+  });
+
+  server.on("/stop", HTTP_GET, [](AsyncWebServerRequest *request){
+    myServo.write(90); // 90 stops continuous rotation servo
+    isMovingForward = false;
+    request->send(200, "text/plain", "OK");
+  });
+
+  server.on("/left", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send(200, "text/plain", "OK");
+  });
+  
+  server.on("/right", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send(200, "text/plain", "OK");
+  });
+
+  // 6. Bind WebSocket Telemetry Route
+  server.addHandler(&ws);
+
+  // 7. Start Web Server
+  server.begin();
+  Serial.println("HTTP Web Server running.");
+}
+
+void loop() {
+  ws.cleanupClients();
+
+  // Read Ultrasonic distance
+  currentDistanceCm = getDistance();
+
+  // Automatic Collision Avoidance Check (20 cm safety boundary)
+  if (isMovingForward && currentDistanceCm > 0.0 && currentDistanceCm < 20.0) {
+    myServo.write(90); // Force stop
+    isMovingForward = false;
+    Serial.println("[AUTO-STOP] Obstacle detected! Stopped bot.");
+  }
+
+  // Send Telemetry at 10Hz (every 100 milliseconds)
+  if (millis() - lastTelemetryTime > 100) {
+    lastTelemetryTime = millis();
+    
+    // Read Temperature & Pressure
+    float altitude = bmp.readAltitude(1013.25);
+    float temperature = dht.readTemperature();
+    float humidity = dht.readHumidity();
+    float pressure = bmp.readPressure() / 100.0F; // Pa to hPa
+    
+    // Format JSON document to send over WebSocket
+    JsonDocument doc;
+    
+    if (currentDistanceCm > 0) {
+      doc["distance"] = String(currentDistanceCm / 100.0, 2).toFloat(); // Convert cm to meters
+    } else {
+      doc["distance"] = 0;
+    }
+    
+    doc["altitude"] = String(altitude, 1).toFloat();
+    doc["temperature"] = isnan(temperature) ? 0.0F : String(temperature, 1).toFloat();
+    doc["humidity"] = isnan(humidity) ? 0.0F : String(humidity, 1).toFloat();
+    doc["pressure"] = isnan(pressure) ? 0.0F : String(pressure, 1).toFloat();
+    doc["battery"] = 100; // Place holder battery metric
+    doc["obstacle"] = (currentDistanceCm > 0.0 && currentDistanceCm < 20.0);
+    
+    char jsonString[250];
+    serializeJson(doc, jsonString);
+    ws.textAll(jsonString); // Broadcast telemetry to web UI client
+  }
+}
 
 
 # 6.4 FLOW CHART-WORKING PROCESS
