@@ -75,4 +75,39 @@
 <img width="1054" height="1492" alt="WhatsApp Image 2026-04-27 at 11 22 24 PM" src="https://github.com/user-attachments/assets/a6be1635-af02-4a9d-880d-4a248f21f753" />
 
 
-## 
+## BILL OF MATERIALS
+
+<table>
+<tr>
+<th>Sl.No</th>
+<th>Component</th>
+<th>Specification</th>
+<th>Quantity</th>
+</tr>
+
+<tr><td>1</td><td>Foam Sheet</td><td>10 mm thickness</td><td>1</td></tr>
+<tr><td>2</td><td>Side Frame</td><td>Acrylic Sheet, 4 mm</td><td>4</td></tr>
+<tr><td>3</td><td>Gear-1</td><td>Acrylic Sheet, 4 mm</td><td>6</td></tr>
+<tr><td>4</td><td>Nylon Rod</td><td>Ø8 mm × 90 mm</td><td>1</td></tr>
+<tr><td>5</td><td>Base Plate</td><td>Acrylic Sheet, 4 mm</td><td>1</td></tr>
+<tr><td>6</td><td>Aluminium Rod</td><td>Ø8 mm × 100 mm</td><td>1</td></tr>
+<tr><td>7</td><td>Coupling Spacers</td><td>Acrylic/Aluminium Spacer, 4 mm</td><td>22</td></tr>
+<tr><td>8</td><td>Gear-2</td><td>Acrylic Sheet, 4 mm</td><td>1</td></tr>
+<tr><td>9</td><td>Fevikwik Adhesive</td><td>Instant Adhesive</td><td>1</td></tr>
+<tr><td>10</td><td>Leg Plates</td><td>Acrylic Sheet</td><td>8</td></tr>
+<tr><td>11</td><td>Link Plates</td><td>Acrylic Sheet</td><td>8</td></tr>
+<tr><td>12</td><td>Nut Bolt Set</td><td>M6</td><td>5</td></tr>
+<tr><td>13</td><td>Bolt Sleeves</td><td>Ø4 mm × 10 mm</td><td>4</td></tr>
+<tr><td>14</td><td>Nut Bolt Set</td><td>Ø4 mm × 25 mm</td><td>8</td></tr>
+<tr><td>15</td><td>Nut Bolt Set</td><td>Ø4 mm × 15 mm</td><td>8</td></tr>
+<tr><td>16</td><td>Sleeves</td><td>Ø4 mm × 25 mm</td><td>2</td></tr>
+<tr><td>17</td><td>Fevikwik</td><td>Adhesive</td><td>1</td></tr>
+<tr><td>18</td><td>Sleeves</td><td>Ø6 mm × 30 mm</td><td>1</td></tr>
+<tr><td>19</td><td>Nylon Rod</td><td>Ø8 mm × 200 mm</td><td>1</td></tr>
+<tr><td>20</td><td>Nut Bolt</td><td>Ø4 mm × 30 mm</td><td>1</td></tr>
+<tr><td>21</td><td>Top Plate</td><td>Acrylic Sheet, 4 mm</td><td>1</td></tr>
+<tr><td>22</td><td>Washers</td><td>Ø8 mm</td><td>12</td></tr>
+<tr><td>23</td><td>Nut Bolt Set</td><td>Ø2 mm × 35 mm</td><td>8</td></tr>
+
+</table>
+
