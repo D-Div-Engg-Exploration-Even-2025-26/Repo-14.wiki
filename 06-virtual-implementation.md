@@ -48,11 +48,18 @@
 
 
 ## BODY OF THE SPIDER 
-<img width="1688" height="951" alt="image" src="https://github.com/user-attachments/assets/3201f1d3-175c-49c5-b710-b0e45a236628" />
+<img width="730" height="470" alt="image" src="https://github.com/user-attachments/assets/92bf5be3-b5fa-444a-9907-b44dcb52dc02" />
+
+
+## KLANN LINKAGE MECHANISM
+<img width="680" height="406" alt="image" src="https://github.com/user-attachments/assets/5fdda799-4a45-45b7-a008-3c30b0b09cba" />
 
 
 ## ROD
 <img width="972" height="567" alt="image" src="https://github.com/user-attachments/assets/11b84d26-5203-445d-94b1-e79c81ad93af" />
+
+## FINAL ASSEMBLY OF PROTOTYPE
+<img width="938" height="469" alt="image" src="https://github.com/user-attachments/assets/3de96fe6-ae37-4d36-a0b0-0630290dc83e" />
 
 
 # 6.3 CIRCUIT DIAGRAM 
