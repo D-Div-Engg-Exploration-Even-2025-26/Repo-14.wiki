@@ -53,83 +53,206 @@ The total power consumption of the spider robot is approximately **5.3 W**. Ther
 
 ---
 
-# 9.2 Motor Sizing Calculation (MG996R Servo)
+# 9.2 Motor Sizing Calculation
 
-## Servo Specifications
+## Servo Motor Selection
+
+The locomotion system of the eight-legged robot is driven using a single MG996R servo motor. The motor was selected based on the estimated robot weight and the torque required to actuate the leg mechanism.
+
+### Servo Specifications
 
 | Parameter | Value |
-|------------|------------|
+|------------|---------|
 | Servo Model | MG996R |
-| Operating Voltage | 4.8V – 7.2V |
-| Rated Torque @ 6V | 11 kg·cm |
+| Operating Voltage | 4.8–7.2 V |
+| Rated Torque @ 6 V | 11 kg·cm |
 | Servo Weight | 55 g |
-
-## Known Design Parameters
-
-| Parameter | Symbol | Value |
-|------------|------------|------------|
-| Number of Legs | n | 8 |
-| Number of Servos | N | 1 |
-| Acrylic Sheet Thickness | t | 4 mm |
-| Estimated Acrylic Structure Weight | W_acrylic | 417 g |
-| Servo Weight | W_servo | 55 g |
-
-## Parameters Required for Complete Motor Sizing
-
-| Parameter | Symbol | Value |
-|------------|------------|------------|
-| Total Robot Weight | W | ______ |
-| Crank Radius | r | ______ |
-| Distance from Servo Shaft to Foot | L | ______ |
-| Walking Speed | v | ______ |
-| Load per Leg | F_leg | ______ |
-
-## Weight Estimation
-
-Estimated Acrylic Structure Weight = 417 g
-
-Servo Weight = 55 g
-
-Total Robot Weight = ______ g
-
-## Load Distribution
-
-### Formula
-
-Load per Leg = Total Robot Weight / Number of Supporting Legs
-
-### Result
-
-Load per Leg = ______
-
-## Torque Requirement
-
-### Formula
-
-Torque = Force × Distance
-
-### Result
-
-Required Torque = ______
-
-## Torque Verification
-
-Available Servo Torque = 11 kg·cm
-
-Required Torque = ______
-
-Safety Factor = Available Torque / Required Torque
-
-Safety Factor = ______
-
-## Motor Selection Verification
-
-| Parameter | Value |
-|------------|--------|
-| Required Torque | ______ |
-| Available Torque | 11 kg·cm |
-| Safety Factor | ______ |
-| Motor Status | Suitable / Not Suitable |
 
 ---
 
+## Design Parameters
+
+| Parameter | Symbol | Value |
+|------------|---------|---------|
+| Number of Legs | n | 8 |
+| Number of Servos | N | 1 |
+| Acrylic Thickness | t | 4 mm |
+| Gear Thickness | tg | 6 mm |
+| Acrylic Structure Weight | Wacrylic | 765 g |
+| Servo Weight | Wservo | 55 g |
+| Electronics and Hardware Weight | We | 115 g |
+
+---
+
+## Total Robot Weight
+
+The total robot mass is calculated as:
+
+$$
+W = W_{acrylic} + W_{servo} + W_e
+$$
+
+Substituting the estimated values:
+
+$$
+W = 765 + 55 + 115
+$$
+
+$$
+W = 935\ g
+$$
+
+$$
+W = 0.935\ kg
+$$
+
+The corresponding weight force is:
+
+$$
+F = mg
+$$
+
+$$
+F = 0.935 \times 9.81
+$$
+
+$$
+F = 9.17\ N
+$$
+
+---
+
+## Load Distribution
+
+Assuming that all eight legs contribute equally to supporting the robot weight:
+
+$$
+F_{leg} = \frac{F}{n}
+$$
+
+$$
+F_{leg} = \frac{9.17}{8}
+$$
+
+$$
+F_{leg} = 1.15\ N
+$$
+
+---
+
+## Crank Radius
+
+Based on the CAD model, the crank radius is approximated as:
+
+$$
+r = 15\ mm
+$$
+
+$$
+r = 0.015\ m
+$$
+
+---
+
+## Required Torque
+
+The torque required to move the leg mechanism is:
+
+$$
+T = F_{leg} \times r
+$$
+
+Substituting the calculated values:
+
+$$
+T = 1.15 \times 0.015
+$$
+
+$$
+T = 0.0173\ N\cdot m
+$$
+
+Converting to kg·cm:
+
+$$
+1\ N\cdot m = 10.197\ kg\cdot cm
+$$
+
+$$
+T = 0.0173 \times 10.197
+$$
+
+$$
+T = 0.18\ kg\cdot cm
+$$
+
+---
+
+## Factor of Safety
+
+A factor of safety of 2 is applied to account for frictional losses, dynamic loading, and manufacturing tolerances.
+
+$$
+T_{design} = 2 \times T
+$$
+
+$$
+T_{design} = 2 \times 0.18
+$$
+
+$$
+T_{design} = 0.36\ kg\cdot cm
+$$
+
+---
+
+## Torque Verification
+
+Available motor torque:
+
+$$
+T_{available} = 11\ kg\cdot cm
+$$
+
+Required design torque:
+
+$$
+T_{required} = 0.36\ kg\cdot cm
+$$
+
+Safety factor:
+
+$$
+SF = \frac{T_{available}}{T_{required}}
+$$
+
+$$
+SF = \frac{11}{0.36}
+$$
+
+$$
+SF = 30.56
+$$
+
+---
+
+## Results
+
+| Parameter | Value |
+|------------|---------|
+| Total Robot Mass | 0.935 kg |
+| Weight Force | 9.17 N |
+| Load per Leg | 1.15 N |
+| Crank Radius | 15 mm |
+| Required Torque | 0.18 kg·cm |
+| Design Torque | 0.36 kg·cm |
+| Available Servo Torque | 11 kg·cm |
+| Safety Factor | 30.56 |
+
+---
+
+## Conclusion
+
+The estimated total mass of the robot is **0.935 kg**. The calculated design torque requirement is **0.36 kg·cm**, while the MG996R servo motor can provide up to **11 kg·cm** of torque at 6 V.
+
+Since the available torque is significantly greater than the required torque, the MG996R servo motor is suitable for driving the eight-legged walking mechanism and provides a substantial safety margin for reliable operation.
