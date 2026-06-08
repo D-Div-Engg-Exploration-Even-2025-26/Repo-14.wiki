@@ -39,10 +39,9 @@ P = 5.3 W
 | Parameter | Value |
 |------------|--------|
 | Adapter Voltage | 5 V |
-| Adapter Current | ______ A |
-| Adapter Power | 5 × Adapter Current |
+| Adapter Current | 2 A |
+| Adapter Power | 5 × 2 |
 
-### Example (5V, 2A Adapter)
 
 Adapter Power = 5 × 2
 
