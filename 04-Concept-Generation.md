@@ -151,5 +151,4 @@
 ![4](https://github.com/user-attachments/assets/9e6e7070-9774-48c5-86db-8ed95f20e348)
 
 ## DESIGN 5
-
-![5](https://github.com/user-attachments/assets/deea28d5-c46f-4349-bd8f-a48b16ff55fb)
+<img width="727" height="801" alt="image" src="https://github.com/user-attachments/assets/c23b02d2-2ab1-401e-8899-d32423809a02" />
